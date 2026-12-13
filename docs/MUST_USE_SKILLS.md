@@ -35,7 +35,7 @@ Daftar skill wajib yang perlu dipasang dan diaktifkan pada AI coding agent sebel
 ---
 
 ## 4. Keamanan Input & File Upload User
-* **`security-review` / `owasp-security`**
+* **`differential-review`**
   * **Repositori:** `https://github.com/trailofbits/skills`
   * **Fungsi:** Mengaudit sanitasi output Blade (pencegahan XSS pada isi *thread* forum dan profil microsite), validasi keamanan unggahan gambar (konversi WebP & batasan ukuran), *rate limiting*, serta proteksi *reserved slugs*.
 
@@ -54,6 +54,6 @@ Daftar skill wajib yang perlu dipasang dan diaktifkan pada AI coding agent sebel
 - Always follow `ponytail` and `superpowers` workflows before writing production code.
 - Run `ui-ux-pro-max` first to generate `DESIGN_SYSTEM.md` for main app layouts; use `frontend-design` when creating distinct public microsite templates in `resources/views/templates/`.
 - Apply `laravel/boost` and `laravel-best-practices` for all migrations, controllers, FormRequests, and Blade components.
-- Run `security-review` on all user-generated content (forum threads, replies, JSON payloads) and image upload handlers.
+- Run `differential-review` on all user-generated content (forum threads, replies, JSON payloads) and image upload handlers.
 - Apply `seo-audit` and `schema-markup` on all public-facing Blade layouts.
 ```

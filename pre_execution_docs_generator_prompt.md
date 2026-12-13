@@ -72,7 +72,7 @@ root-project/
   * **Fase 1:** Inisialisasi proyek Laravel versi terbaru, konfigurasi database, Google Socialite Auth, dan migrasi tabel.
   * **Fase 2:** Jalankan skill `ui-ux-pro-max` untuk menghasilkan `docs/DESIGN_SYSTEM.md` serta komponen layout utama (menggunakan Tailwind CSS versi terbaru).
   * **Fase 3:** Implementasi fitur inti dan halaman publik (gunakan skill `frontend-design` jika proyek membutuhkan variasi template publik yang berbeda-beda).
-  * **Fase 4:** Implementasi panel admin/moderasi, audit keamanan (`security-review`), audit SEO (`seo-audit`), dan persiapan deployment ke Hostinger Business.
+  * **Fase 4:** Implementasi panel admin/moderasi, audit keamanan (`differential-review`), audit SEO (`seo-audit`), dan persiapan deployment ke Hostinger Business.
 
 ### 6. `AGENTS.md` (Master Agent Instructions di Root Repositori)
 * Ringkasan arsitektur proyek dan standar penggunaan **latest stable version** (Laravel, PHP, Tailwind CSS, Alpine.js) yang wajib dibaca di setiap awal sesi Antigravity IDE.
