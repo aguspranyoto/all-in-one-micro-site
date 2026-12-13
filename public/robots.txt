@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /login
+Disallow: /register
+Disallow: /auth/
+Disallow: /api/
+Disallow: /webhooks/
+Disallow: /templates/preview/
+
+Sitemap: https://slira.id/sitemap.xml
