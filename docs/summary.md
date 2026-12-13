@@ -1,8 +1,9 @@
-# Project 1: All-in-One Personal & Business Micro-Site Builder
+# Project 1: All-in-One Personal & Business Micro-Site Builder (slira.id)
 
 ## 1. Konsep & Value Proposition
-Platform pembuatan halaman web instan berbasis template tanpa perlu kemampuan *coding*. Pengguna cukup memilih kategori halaman, memilih desain template, mengisi form konten, dan langsung mendapatkan tautan publik siap sebar dengan format *path-based URL* (`domainkamu.com/{slug}`).
+Platform pembuatan halaman web instan berbasis template tanpa perlu kemampuan *coding*. Pengguna cukup memilih kategori halaman, memilih desain template, mengisi form konten, dan langsung mendapatkan tautan publik siap sebar dengan format *path-based URL* (`slira.id/{slug}`).
 
+* **Domain Resmi:** `slira.id`
 * **Target Pasar Utama:** Tenaga penjual (sales), calon pengantin, pelaku UMKM, pengurus komunitas/rumah ibadah (seperti masjid), dan pekerja lepas (*freelancer*).
 * **Keunggulan Teknis:** Dirender sebagai HTML murni dari server (**Pure Laravel Blade**) sehingga sangat cepat di perangkat seluler, ramah SEO, dan langsung menghasilkan *preview* kartu gambar/judul (OpenGraph) saat tautan dibagikan ke WhatsApp, Instagram, atau Telegram.
 
@@ -60,7 +61,7 @@ Satu halaman penjualan terfokus (*single-product landing page*) untuk penjual on
   * Registrasi dan login satu klik menggunakan **Google OAuth (`Login with Google`)** maupun email standar (SMTP gratis Hostinger).
   * Konfigurasi `SESSION_DRIVER=database` dan `CACHE_STORE=database` di MySQL.
 * **Strategi Routing (Path-Based):**
-  * Menggunakan satu domain utama dengan struktur path: `domainkamu.com/{slug}` (contoh: `domainkamu.com/budi-toyota`, `domainkamu.com/masjid-al-ikhlas`, `domainkamu.com/romeo-juliet`).
+  * Menggunakan satu domain utama dengan struktur path: `slira.id/{slug}` (contoh: `slira.id/budi-toyota`, `slira.id/masjid-al-ikhlas`, `slira.id/romeo-juliet`).
   * Menghindari *wildcard subdomain* agar tidak terkendala sertifikat SSL manual.
   * Validasi ketat terhadap *reserved slugs* (`admin`, `login`, `register`, `dashboard`, `pricing`, `api`, `templates`, `storage`).
 * **Arsitektur Multi-Template Blade:**

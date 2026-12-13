@@ -1,6 +1,6 @@
 # Must-Use Skills Before Executing Projects
 
-Daftar skill wajib yang perlu dipasang dan diaktifkan pada AI coding agent sebelum memulai proses pembangunan **Project 1 (All-in-One Micro-Site Builder)** maupun **Project 2 (PusatGTA6.id)** menggunakan stack **Pure Laravel (Blade + Tailwind CSS + Alpine.js)** di Hostinger Business.
+Daftar skill wajib yang perlu dipasang dan diaktifkan pada AI coding agent sebelum memulai proses pembangunan **Project All-in-One Micro-Site Builder** menggunakan stack **Pure Laravel (Blade + Tailwind CSS + Alpine.js)** di Hostinger Business.
 
 ---
 
